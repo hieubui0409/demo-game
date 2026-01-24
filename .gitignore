@@ -19,6 +19,7 @@ Logs/
 *.mdb.meta
 
 # Visual Studio / Rider / VS Code
+.vs/
 *.csproj
 *.sln
 *.suo
