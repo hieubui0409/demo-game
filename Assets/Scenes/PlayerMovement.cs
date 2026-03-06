@@ -18,4 +18,13 @@ Camera.main.ScreenToWorldPoint(Input.mousePosition);
         worldPoint.z = 0;
         transform.position = worldPoint;
     }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.GetComponent<EnemyHealth>())
+        {
+            collision.gameObject.GetComponent<EnemyHealth>().TakeDamage(999);
+
+            GetComponent<PlayerHealth>().TakeDamage(999);
+        }
+    }
 }
